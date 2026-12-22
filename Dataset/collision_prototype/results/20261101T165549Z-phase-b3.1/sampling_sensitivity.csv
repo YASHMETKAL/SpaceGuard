@@ -1,0 +1,4 @@
+run_id,sampling_interval_seconds,pair_count,timestamp_count,detected_local_minima,boundary_minima,refined_local_minima,failed_refinements,runtime_seconds,rss_before_bytes,peak_process_rss_bytes,memory_increase_bytes,propagation_grid_evaluations,close_approach_refinement_evaluations,interval_start_utc,interval_end_utc
+20261101T165549Z-phase-b3.1,120,45,2161,3374,43,3374,0,1.5070717080006943,76611584,84475904,7864320,21610,3374,2026-11-01T16:14:58.679459Z,2026-11-04T16:14:58.679459Z
+20261101T165549Z-phase-b3.1,60,45,4321,3374,43,3374,0,2.266408583000157,84574208,86147072,1572864,43210,3374,2026-11-01T16:14:58.679459Z,2026-11-04T16:14:58.679459Z
+20261101T165549Z-phase-b3.1,30,45,8641,3374,42,3374,0,3.8996777920001477,86147072,96387072,10240000,86410,3374,2026-11-01T16:14:58.679459Z,2026-11-04T16:14:58.679459Z

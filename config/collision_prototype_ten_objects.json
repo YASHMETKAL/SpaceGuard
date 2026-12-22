@@ -1,0 +1,46 @@
+{
+  "source": {
+    "name": "CelesTrak GP data service",
+    "base_url": "https://celestrak.org/NORAD/elements/gp.php",
+    "format": "TLE"
+  },
+  "storage": {
+    "raw_tle_dir": "Dataset/collision_prototype/b3_tle/raw_tle",
+    "metadata_dir": "Dataset/collision_prototype/b3_tle/metadata",
+    "validation_report": "docs/collision_extension/CELESTRAK_DATA_VALIDATION_B3.md",
+    "results_dir": "Dataset/collision_prototype/results"
+  },
+  "freshness": {
+    "warning_age_days_at_retrieval": 30,
+    "warning_age_days_at_propagation_start": 30,
+    "warning_age_days_at_propagation_end": 30
+  },
+  "retrieval": {
+    "connect_timeout_seconds": 10,
+    "read_timeout_seconds": 30,
+    "max_attempts": 3,
+    "backoff_seconds": 1.0,
+    "user_agent": "SpaceGuard/1.0 bounded collision prototype B3"
+  },
+  "propagation": {
+    "default_horizon_hours": 72,
+    "maximum_horizon_hours": 72,
+    "start_utc": "2026-11-01T16:14:58.679459Z",
+    "end_utc": "2026-11-04T16:14:58.679459Z",
+    "sampling_intervals_seconds": [120, 60, 30],
+    "reference_interval_seconds": 30,
+    "time_zone": "UTC",
+    "refinement_tolerance_seconds": 0.01
+  },
+  "limits": {
+    "required_object_count": 10,
+    "minimum_valid_objects": 10,
+    "maximum_selected_objects": 10,
+    "maximum_pairs": 45,
+    "maximum_propagation_evaluations": 86410
+  },
+  "resource_limits": {
+    "maximum_runtime_seconds_per_interval": 600,
+    "maximum_process_rss_bytes": 4294967296
+  }
+}

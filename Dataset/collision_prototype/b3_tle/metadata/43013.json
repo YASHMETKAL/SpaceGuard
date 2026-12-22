@@ -1,0 +1,15 @@
+{
+  "norad_id": 43013,
+  "label": "catalog-object-43013",
+  "line1": "1 43013U 17073A   26305.23723885  .00000066  00000+0  52528-4 0  9990",
+  "line2": "2 43013  98.7903 243.5426 0000631 139.0311 221.0913 14.19534254463912",
+  "tle_epoch_utc": "2026-11-01T05:41:37.436640Z",
+  "retrieved_at_utc": "2026-11-01T16:46:58.502644Z",
+  "source_name": "CelesTrak GP data service",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=43013&FORMAT=TLE",
+  "raw_response_sha256": "e95ea044d2104efd18c9adf3dc33183711da682c16282487eacc883520f460f2",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "stale_warning": null,
+  "cache_used": false
+}

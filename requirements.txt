@@ -1,0 +1,15 @@
+pyspark
+pandas
+pyarrow
+numpy
+matplotlib
+seaborn
+scikit-learn
+plotly
+Pillow
+streamlit
+sgp4
+skyfield
+scipy
+psutil
+jupyter

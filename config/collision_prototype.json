@@ -1,0 +1,29 @@
+{
+  "source": {
+    "name": "CelesTrak GP data service",
+    "base_url": "https://celestrak.org/NORAD/elements/gp.php",
+    "format": "TLE"
+  },
+  "freshness": {
+    "warning_age_days_at_retrieval": 30,
+    "warning_age_days_at_propagation_start": 30,
+    "warning_age_days_at_propagation_end": 30
+  },
+  "retrieval": {
+    "connect_timeout_seconds": 10,
+    "read_timeout_seconds": 30,
+    "max_attempts": 3,
+    "backoff_seconds": 1.0,
+    "user_agent": "SpaceGuard/1.0 bounded collision prototype"
+  },
+  "propagation": {
+    "default_horizon_hours": 24,
+    "maximum_horizon_hours": 72,
+    "sampling_interval_seconds": 60,
+    "time_zone": "UTC"
+  },
+  "limits": {
+    "minimum_valid_objects": 5,
+    "maximum_selected_objects": 10
+  }
+}

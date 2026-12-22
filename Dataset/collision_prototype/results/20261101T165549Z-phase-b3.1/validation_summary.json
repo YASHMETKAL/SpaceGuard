@@ -1,0 +1,17 @@
+{
+  "run_id": "20261101T165549Z-phase-b3.1",
+  "object_count": 10,
+  "pair_count": 45,
+  "sampling_intervals_seconds": [
+    120,
+    60,
+    30
+  ],
+  "failed_refinements": 0,
+  "historical_b3_failures_reanalyzed": 8,
+  "cross_sampling_rows": 6748,
+  "cross_sampling_unmatched": 0,
+  "cross_sampling_ambiguous": 0,
+  "dense_verification_pairs": 5,
+  "historical_b3_run_unchanged": true
+}

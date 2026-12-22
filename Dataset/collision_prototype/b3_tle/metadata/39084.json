@@ -1,0 +1,15 @@
+{
+  "norad_id": 39084,
+  "label": "catalog-object-39084",
+  "line1": "1 39084U 13008A   26305.29576425  .00000204  00000+0  55270-4 0  9990",
+  "line2": "2 39084  98.2162  13.6941 0001305  91.0905 269.0444 14.57102954717867",
+  "tle_epoch_utc": "2026-11-01T07:05:54.031200Z",
+  "retrieved_at_utc": "2026-11-01T16:47:05.080278Z",
+  "source_name": "CelesTrak GP data service",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=39084&FORMAT=TLE",
+  "raw_response_sha256": "4cfa57ad4b6e92458deeb1fd35eb006ae3e205435b07697277b9807ad7271675",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "stale_warning": null,
+  "cache_used": false
+}

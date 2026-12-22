@@ -1,0 +1,33 @@
+{
+  "run_id": "20261101T164106Z-phase-b2-4bf1c64d",
+  "fixed_tle_metadata": "Dataset/collision_prototype/metadata/*.json",
+  "object_ids": [
+    25544,
+    33591,
+    20580,
+    43013,
+    40967
+  ],
+  "window_start_utc": "2026-11-01T16:14:58.679459Z",
+  "window_end_utc": "2026-11-02T16:14:58.679459Z",
+  "sampling_intervals_seconds": [
+    120,
+    60,
+    30
+  ],
+  "pair_count": 10,
+  "reference_interval_seconds": 30,
+  "independent_verification": {
+    "max_distance_abs_error_km": 0.0,
+    "max_speed_abs_error_km_s": 0.0,
+    "all_tca_inside_window": true,
+    "all_sgp4_error_codes_zero": true
+  },
+  "software_versions": {
+    "python": "3.11.17",
+    "sgp4": "2.27",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6"
+  },
+  "scientific_note": "30-second sampling is the bounded comparison reference, not mathematical ground truth; all results remain TLE/SGP4 model estimates."
+}

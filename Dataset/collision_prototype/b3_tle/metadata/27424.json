@@ -1,0 +1,15 @@
+{
+  "norad_id": 27424,
+  "label": "catalog-object-27424",
+  "line1": "1 27424U 02022A   26305.18897170  .00000481  00000+0  10520-3 0  9995",
+  "line2": "2 27424  98.4474 277.3458 0000856  99.0426 317.4586 14.62258239303295",
+  "tle_epoch_utc": "2026-11-01T04:32:07.154880Z",
+  "retrieved_at_utc": "2026-11-01T16:47:02.344925Z",
+  "source_name": "CelesTrak GP data service",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=27424&FORMAT=TLE",
+  "raw_response_sha256": "0ae06c5a4109e8afe7e89f56c4d5253222b27ebb069f47a359800be0d6844b22",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "stale_warning": null,
+  "cache_used": false
+}

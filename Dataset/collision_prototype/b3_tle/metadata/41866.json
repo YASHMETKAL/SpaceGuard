@@ -1,0 +1,15 @@
+{
+  "norad_id": 41866,
+  "label": "catalog-object-41866",
+  "line1": "1 41866U 16071A   26305.23767049 -.00000097  00000+0  00000+0 0  9999",
+  "line2": "2 41866   0.6768  83.5818 0002701 164.6577 133.2059  1.00270473 36470",
+  "tle_epoch_utc": "2026-11-01T05:42:14.730336Z",
+  "retrieved_at_utc": "2026-11-01T16:47:08.174204Z",
+  "source_name": "CelesTrak GP data service",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=41866&FORMAT=TLE",
+  "raw_response_sha256": "e49c96bae8f9a90a6425759bf9dc4c2dc4d62f98d3380fe0ec63f0b4b0ee26df",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "stale_warning": null,
+  "cache_used": false
+}

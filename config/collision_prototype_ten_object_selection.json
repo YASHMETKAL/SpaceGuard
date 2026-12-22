@@ -1,0 +1,16 @@
+{
+  "source": "CelesTrak GP data service",
+  "selection_rationale": "Retain the five validated B1 objects and add five catalog numbers selected before retrieval to create a varied, reproducible ten-object bounded sample. Selection is not based on predicted close approaches and makes no operational-status claim.",
+  "objects": [
+    {"norad_id": 25544, "label": "catalog-object-25544"},
+    {"norad_id": 33591, "label": "catalog-object-33591"},
+    {"norad_id": 20580, "label": "catalog-object-20580"},
+    {"norad_id": 43013, "label": "catalog-object-43013"},
+    {"norad_id": 40967, "label": "catalog-object-40967"},
+    {"norad_id": 27424, "label": "catalog-object-27424"},
+    {"norad_id": 28654, "label": "catalog-object-28654"},
+    {"norad_id": 39084, "label": "catalog-object-39084"},
+    {"norad_id": 40069, "label": "catalog-object-40069"},
+    {"norad_id": 41866, "label": "catalog-object-41866"}
+  ]
+}

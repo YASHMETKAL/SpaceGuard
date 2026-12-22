@@ -1,0 +1,184 @@
+{
+  "phase": "10.1",
+  "assessment_type": "ownership_aware_read_only_preflight",
+  "decision": "NO_GO_WINDOW_BUDGET_EXCEEDED",
+  "candidate_generation_executed": false,
+  "observation_pair_rows_generated": false,
+  "object_pair_rows_generated": false,
+  "self_join_executed": false,
+  "cross_join_executed": false,
+  "cleaned_parquet_modified": false,
+  "phase1_to_10_outputs_modified": false,
+  "dataset_reconciliation": {
+    "valid_observation_count": 17773054,
+    "distinct_norad_count": 31711,
+    "minimum_epoch": "2025-01-01T05:30:00.999648",
+    "maximum_epoch": "2026-01-01T03:52:20.946432",
+    "core_observation_sum": 17773054,
+    "distinct_occurrence_ids": 17773054,
+    "repeated_occurrence_id_groups": 0
+  },
+  "coverage": {
+    "start_inclusive": "2025-01-01",
+    "end_exclusive": "2026-01-02",
+    "core_window_count": 366,
+    "pre_halo_days": 1,
+    "post_halo_days": 1,
+    "read_interval": "[d\u22121 day, d+2 days)",
+    "owner_endpoint_dates": "d and d+1; pairs with earlier endpoint d\u22121 belong to the preceding owner date"
+  },
+  "ownership_rule": {
+    "anchor_order": "(epoch timestamp, stable occurrence_observation_id)",
+    "owner_date": "local calendar date of earlier endpoint under Asia/Kolkata session timezone",
+    "equal_epochs": "occurrence ID breaks the endpoint ordering tie; both endpoints remain in the same owner date",
+    "canonical_unordered_identity": "sort the two stable occurrence IDs; no IDs or pair rows are generated in this preflight"
+  },
+  "thresholds_project_defined": {
+    "epoch_window_days": 1,
+    "inclination_difference_degrees": 2,
+    "raan_circular_difference_degrees": 5,
+    "eccentricity_difference": 0.02,
+    "arg_perigee_circular_difference_degrees": 5,
+    "mean_anomaly_circular_difference_degrees": 10,
+    "mean_motion_difference_revolutions_per_day": 0.05,
+    "period_difference_minutes": 0.4,
+    "altitude_difference_km": 50,
+    "blocking_epoch_bin_days": 1,
+    "blocking_mean_motion_bin_revolutions_per_day": 0.05,
+    "preflight_mean_motion_bin_revolutions_per_day": 0.1,
+    "blocking_inclination_bin_degrees": 2.0,
+    "blocking_eccentricity_bin": 0.02,
+    "blocking_raan_bin_degrees": 5.0,
+    "blocking_arg_perigee_bin_degrees": 5.0,
+    "blocking_mean_anomaly_bin_degrees": 10.0,
+    "numeric_comparison_decimal_precision": 20,
+    "numeric_comparison_decimal_scale": 15,
+    "numeric_comparison_rounding": "HALF_UP",
+    "numeric_comparison_quantum": "0.000000000000001",
+    "pilot_limit_observation_pairs": 50000000
+  },
+  "synthetic_validation": {
+    "status": "PASS",
+    "tests_run": 5,
+    "failures": 0,
+    "errors": 0,
+    "test_output": "----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK"
+  },
+  "window_blocker_recall_validation": {
+    "status": "PASS",
+    "reference_pairs": 93,
+    "blocked_pairs": 93,
+    "missing_pairs": 0,
+    "unexpected_pairs": 0
+  },
+  "block_aggregation": {
+    "grouped_input_rows": 21453395,
+    "block_key_dimensions": [
+      "epoch_day",
+      "mean_motion",
+      "inclination",
+      "eccentricity",
+      "circular_raan",
+      "circular_arg_perigee",
+      "circular_mean_anomaly"
+    ],
+    "uses_exact_timestamp_pair_filter": false,
+    "uses_final_orbital_predicate": false,
+    "independent_feature_selectivities_multiplied": false,
+    "bound_semantics": "Conservative count of block-compatible observation combinations owned by each date, not an exact candidate count.",
+    "object_pair_bound_semantics": "Block-local object incidence products capped by the Phase 10 three-day distinct-object maximum; conservative upper bound."
+  },
+  "ownership_workload": {
+    "window_count": 366,
+    "windows_exceeding_budget": 4,
+    "percent_windows_exceeding_budget": 1.0929,
+    "minimum": 1,
+    "mean": 1550296.1721311475,
+    "median": 1385028.5,
+    "p90": 2501857,
+    "p95": 3889983,
+    "maximum": 5466578,
+    "top_workload_dates": [
+      {
+        "date": "2025-10-25",
+        "ownership_aware_upper_bound": 5466578,
+        "window_full_window_upper_bound": 10918678
+      },
+      {
+        "date": "2025-12-09",
+        "ownership_aware_upper_bound": 5351570,
+        "window_full_window_upper_bound": 11270448
+      },
+      {
+        "date": "2025-10-26",
+        "ownership_aware_upper_bound": 5284330,
+        "window_full_window_upper_bound": 13310988
+      },
+      {
+        "date": "2025-11-25",
+        "ownership_aware_upper_bound": 5023331,
+        "window_full_window_upper_bound": 11164493
+      },
+      {
+        "date": "2025-10-08",
+        "ownership_aware_upper_bound": 4851498,
+        "window_full_window_upper_bound": 9875486
+      },
+      {
+        "date": "2025-12-02",
+        "ownership_aware_upper_bound": 4655517,
+        "window_full_window_upper_bound": 11072988
+      },
+      {
+        "date": "2025-12-01",
+        "ownership_aware_upper_bound": 4547686,
+        "window_full_window_upper_bound": 10812589
+      },
+      {
+        "date": "2025-12-10",
+        "ownership_aware_upper_bound": 4420809,
+        "window_full_window_upper_bound": 11439536
+      },
+      {
+        "date": "2025-12-27",
+        "ownership_aware_upper_bound": 4370288,
+        "window_full_window_upper_bound": 10865847
+      },
+      {
+        "date": "2025-11-26",
+        "ownership_aware_upper_bound": 4344242,
+        "window_full_window_upper_bound": 10380360
+      }
+    ]
+  },
+  "window_comparison": {
+    "window_windows_exceeding_budget": 57,
+    "window_median": 3423221.5,
+    "window_p90": 6585228,
+    "window_p95": 8823257,
+    "window_maximum": 13310988,
+    "all_owner_bounds_le_phase10": true,
+    "median_reduction": 2038193.0,
+    "median_reduction_percent": 59.5402,
+    "windows_reduced": 366,
+    "budget_recommendation_changed": false
+  },
+  "resources": {
+    "runtime_seconds": 782.297,
+    "operation_seconds": {
+      "strict_dataset_reconciliation": 10.20371250000062,
+      "daily_block_frequency_aggregation": 314.17274195900063,
+      "ownership_aware_sparse_trie_aggregation": 451.14480195800024
+    },
+    "starting_free_disk_bytes": 73146265600,
+    "minimum_free_disk_bytes": 68128342016,
+    "ending_free_disk_bytes": 68276301824,
+    "peak_process_tree_rss_bytes": 1897611264,
+    "minimum_available_system_memory_bytes": 1170358272,
+    "spark_master": "local[2]",
+    "spark_driver_memory": "2g",
+    "spark_shuffle_partitions": "32",
+    "spark_adaptive_execution": "true",
+    "spill_metrics": "Not exposed by the existing local PySpark metrics path."
+  }
+}

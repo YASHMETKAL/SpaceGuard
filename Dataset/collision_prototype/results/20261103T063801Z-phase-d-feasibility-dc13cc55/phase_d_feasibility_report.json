@@ -1,0 +1,159 @@
+{
+  "decision": "BLOCKED",
+  "phase": "D",
+  "generated_at_utc": "2026-11-03T06:38:01.080302Z",
+  "scope": "Saved bounded artifacts only; no downloads and no full-year processing",
+  "historical_artifacts": {
+    "b1_b2_result_directories": [
+      "20261101T161429Z-aeb2fda5",
+      "20261101T161500Z-12c1942f",
+      "20261101T163654Z-9d0789da"
+    ],
+    "b3_result_directories": [
+      "20261101T164811Z-phase-b3",
+      "20261101T164900Z-phase-b3",
+      "20261101T164916Z-phase-b3",
+      "20261101T164938Z-phase-b3"
+    ],
+    "b3_1_result_directories": [
+      "20261101T165459Z-phase-b3.1",
+      "20261101T165549Z-phase-b3.1",
+      "20261101T165703Z-phase-b3.1"
+    ],
+    "b3_1_validation_summary": "Dataset/collision_prototype/results/20261101T165703Z-phase-b3.1/validation_summary.json",
+    "b3_1_validation": {
+      "run_id": "20261101T165703Z-phase-b3.1",
+      "object_count": 10,
+      "pair_count": 45,
+      "sampling_intervals_seconds": [
+        120,
+        60,
+        30
+      ],
+      "failed_refinements": 0,
+      "historical_b3_failures_reanalyzed": 8,
+      "cross_sampling_rows": 6748,
+      "cross_sampling_unmatched": 0,
+      "cross_sampling_ambiguous": 0,
+      "dense_verification_pairs": 5,
+      "historical_b3_run_unchanged": true
+    }
+  },
+  "available_scientific_inputs": {
+    "states_at_saved_samples": true,
+    "state_units": "km,km,km,km/s,km/s,km/s",
+    "coordinate_frame": "TEME",
+    "time_system": "UTC",
+    "relative_geometry_and_miss_distance": true,
+    "relative_velocity": true,
+    "tle_provenance": true
+  },
+  "missing_scientific_inputs": [
+    "Validated 6x6 covariance for each object at the encounter timestamp",
+    "Covariance provenance, units, coordinate frame, time system, and transformation rules",
+    "Trustworthy hard-body radius or physical dimensions for each object",
+    "Selected and independently validated encounter-plane Pc method"
+  ],
+  "metadata_fields_found": [
+    "cache_used",
+    "label",
+    "line1",
+    "line2",
+    "norad_id",
+    "raw_response_sha256",
+    "retrieved_at_utc",
+    "source_name",
+    "source_url",
+    "stale_warning",
+    "tle_epoch_utc",
+    "validation_errors",
+    "validation_status"
+  ],
+  "inspected_parquet_schemas": [
+    {
+      "path": "Dataset/collision_prototype/results/20261101T161500Z-12c1942f/propagation_states.parquet",
+      "rows": 7205,
+      "columns": [
+        "norad_id",
+        "timestamp_utc",
+        "tle_epoch_utc",
+        "position_x_km",
+        "position_y_km",
+        "position_z_km",
+        "velocity_x_km_s",
+        "velocity_y_km_s",
+        "velocity_z_km_s",
+        "coordinate_frame",
+        "sgp4_error_code",
+        "source_tle_checksum"
+      ]
+    },
+    {
+      "path": "Dataset/collision_prototype/results/20261101T161429Z-aeb2fda5/close_approaches.parquet",
+      "rows": 10,
+      "columns": [
+        "norad_id_1",
+        "norad_id_2",
+        "tle_checksum_1",
+        "tle_checksum_2",
+        "propagation_start_utc",
+        "propagation_end_utc",
+        "coarse_tca_utc",
+        "coarse_minimum_separation_km",
+        "coarse_relative_speed_km_s",
+        "refined_tca_utc",
+        "refined_miss_distance_km",
+        "refined_relative_speed_km_s",
+        "refinement_method",
+        "refinement_tolerance_seconds",
+        "refinement_status",
+        "propagation_status",
+        "error"
+      ]
+    },
+    {
+      "path": "Dataset/collision_prototype/results/20261101T164916Z-phase-b3/pairwise_global_minima.parquet",
+      "rows": 45,
+      "columns": [
+        "norad_id_1",
+        "norad_id_2",
+        "tle_checksum_1",
+        "tle_checksum_2",
+        "propagation_start_utc",
+        "propagation_end_utc",
+        "coarse_tca_utc",
+        "coarse_minimum_separation_km",
+        "coarse_relative_speed_km_s",
+        "detected_local_minima",
+        "boundary_minima_detected",
+        "refined_local_minima_count",
+        "refinement_failed_count",
+        "refined_tca_utc",
+        "refined_miss_distance_km",
+        "refined_relative_speed_km_s",
+        "refinement_method",
+        "refinement_tolerance_seconds",
+        "refinement_status",
+        "propagation_status",
+        "error",
+        "sampling_interval_seconds",
+        "run_id"
+      ]
+    }
+  ],
+  "safety_boundary": {
+    "module": "src/collision/collision_probability.py",
+    "behavior": "Reject missing or invalid inputs; never return a Pc value"
+  },
+  "limitations": [
+    "TLE/SGP4 model error is not a covariance.",
+    "Geometric miss distance is not collision probability.",
+    "The bounded prototype is not operational conjunction screening."
+  ],
+  "software": {
+    "python": "3.11.17",
+    "pandas": "3.1.0"
+  },
+  "runtime_seconds": 0.09955274999811081,
+  "peak_rss_bytes": 115032064
+}

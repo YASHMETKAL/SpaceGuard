@@ -1,0 +1,15 @@
+{
+  "norad_id": 40069,
+  "label": "catalog-object-40069",
+  "line1": "1 40069U 14037A   26305.26378792  .00000474  00000+0  23596-3 0  9996",
+  "line2": "2 40069  98.5327 276.2755 0006090   9.8434 350.2862 14.21495946638796",
+  "tle_epoch_utc": "2026-11-01T06:19:51.276288Z",
+  "retrieved_at_utc": "2026-11-01T16:47:06.451314Z",
+  "source_name": "CelesTrak GP data service",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=40069&FORMAT=TLE",
+  "raw_response_sha256": "6195e999e4d05e4643b8286c7ea6ff0469da08e495ea41d719632f8adc7447cf",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "stale_warning": null,
+  "cache_used": false
+}

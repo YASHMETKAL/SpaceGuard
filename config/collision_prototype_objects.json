@@ -1,0 +1,11 @@
+{
+  "source": "CelesTrak GP data service",
+  "selection_rationale": "Small reproducibility pilot spanning five catalog numbers already suitable for direct CATNR lookup. Labels are descriptive identifiers only; no operational-status claim is made.",
+  "objects": [
+    {"norad_id": 25544, "label": "catalog-object-25544"},
+    {"norad_id": 33591, "label": "catalog-object-33591"},
+    {"norad_id": 20580, "label": "catalog-object-20580"},
+    {"norad_id": 43013, "label": "catalog-object-43013"},
+    {"norad_id": 40967, "label": "catalog-object-40967"}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "20261101T164938Z-phase-b3",
+  "selection_path": "/Users/yashmetkal/Documents/CSE(AI & ML)/SEMESTER 7/BDA/SpaceGuard/config/collision_prototype_ten_object_selection.json",
+  "config_path": "/Users/yashmetkal/Documents/CSE(AI & ML)/SEMESTER 7/BDA/SpaceGuard/config/collision_prototype_ten_objects.json",
+  "object_count": 10,
+  "pair_count": 45,
+  "propagation_start_utc": "2026-11-01T16:14:58.679459Z",
+  "propagation_end_utc": "2026-11-04T16:14:58.679459Z",
+  "sampling_intervals_seconds": [
+    120,
+    60,
+    30
+  ],
+  "tle_raw_sha256": {
+    "20580": "25fc75ea9edf2590b31b3f368d2cfdc4bb48112ca7808c6d05394d40b2af874e",
+    "25544": "c062a54f9f79d7f93ead5dd6421642b44d13e98662f5ad1118458873d1a05724",
+    "27424": "5d41a14f1ca77b3ef1e16a26ead419e146dbf6ede4ae6092d6dd710bdf708aea",
+    "28654": "473551f3030895aa7129b54149d54bae8b01382d102ebb94c92bdc17e6a2c92d",
+    "33591": "4fdb796cad36a5bab73b42720b1e0492b745882487d10712a3213f49aad87559",
+    "39084": "f554e8683497682b46321bbe2d42f03f9812c7adc9e3b0e75a6df21d78051e43",
+    "40069": "efd3e53ea22c859e03e4a5914e1ac43abc675bd7acc8b6c82dc0f729b5c7b484",
+    "40967": "3aed4e54fc0728aec7d89488762a91a779dc060b795a092de533ca3835f5140d",
+    "41866": "8bda388f77e26ee9b388d3defa52d9417b19a0ae8f822ec558b50f22c972cf5b",
+    "43013": "a258782f8cc74632b00167a947cee9f7cb1e862adff5cd76cc7e5b588d1ce9a9"
+  },
+  "software": {
+    "python": "3.11.17 (main, Oct  1 2026, 00:48:48) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "sgp4": "2.27",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "outputs": [
+    "all_refined_local_minima.csv",
+    "all_refined_local_minima.parquet",
+    "independent_verification.csv",
+    "object_metadata.csv",
+    "pairwise_global_minima.csv",
+    "pairwise_global_minima.parquet",
+    "pairwise_global_minima_all_intervals.csv",
+    "performance_metrics.json",
+    "run_summary.json",
+    "sampling_sensitivity.csv"
+  ]
+}

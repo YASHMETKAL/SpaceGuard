@@ -1,0 +1,33 @@
+{
+  "run_id": "20261101T161500Z-12c1942f",
+  "prototype_name": "Bounded SGP4-Based Geometric Close-Approach Analysis Prototype",
+  "selected_objects": [
+    25544,
+    33591,
+    20580,
+    43013,
+    40967
+  ],
+  "valid_tle_records": 5,
+  "object_pairs": 10,
+  "propagation_start_utc": "2026-11-01T16:14:58.679459Z",
+  "propagation_end_utc": "2026-11-02T16:14:58.679459Z",
+  "sampling_interval_seconds": 60,
+  "propagation_evaluations": 7205,
+  "pair_formula": "n(n-1)/2",
+  "coarse_sample_count_per_pair": 1441,
+  "refined_results": 10,
+  "detected_local_minima": 296,
+  "tle_age_at_propagation_start_days": {
+    "minimum": 0.37176179929398145,
+    "maximum": 0.5547023992939816
+  },
+  "tle_age_at_propagation_end_days": {
+    "minimum": 1.3717617992939815,
+    "maximum": 1.5547023992939812
+  },
+  "runtime_seconds": 7.721911083000123,
+  "peak_rss_bytes": 150093824,
+  "collision_probability": "unavailable \u2014 required covariance and hard-body-radius data is missing",
+  "scientific_limitations": "Geometric close-approach screening identifies potentially close orbital encounters within the selected object set and propagation horizon. It does not establish collision probability or guarantee complete conjunction detection."
+}

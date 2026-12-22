@@ -1,0 +1,44 @@
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime output
+*.log
+logs/*
+!logs/.gitkeep
+
+# Trained model binaries and generated model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.model
+models/*
+!models/.gitkeep
+
+# Large datasets
+*.parquet
+*.parq
+
+# Spark temporary files and local output
+spark-warehouse/
+metastore_db/
+derby.log
+tmp/
+temp/
+
+# Generated visualizations
+visualizations/*
+!visualizations/.gitkeep
